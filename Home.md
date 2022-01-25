@@ -1,14 +1,10 @@
-# # Welcome to the TESTING wiki!
+Short intro here...
 
-This is a test...
+## Tech updates
 
-## New heading
-More testing here...
 
 ### And a new heading
-
 More text...
 
 ## And a new heading 2
-
 Text here...
