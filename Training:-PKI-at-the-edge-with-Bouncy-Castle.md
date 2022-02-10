@@ -17,9 +17,10 @@ After the training, you will be able to:
 David Hook, Bouncy Castle Developer 
 Bastian Fredriksson, Solution Consultant 
  
-# For more information
+# Watch the training
 Training video: youtube link, when published 
 
+# For more information
 How-to guides in Bouncy Castle documentation:  
 * How to Generate Key Pairs and Certification Requests: https://doc.primekey.com/x/UQ3NAg  
 * How to Generate Certificates and CRLs: https://doc.primekey.com/x/Uw3NAg 
