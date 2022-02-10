@@ -20,7 +20,7 @@ David Hook, Bouncy Castle Developer
 Bastian Fredriksson, Solution Consultant 
  
 ## Watch the training
-Training video: youtube link, when published 
+[Training - PKI at the Edge with Bouncy Castle and EJBCA](https://www.youtube.com/watch?v=W9bR014L2SQ)
 
 ## For more information
 How-to guides in Bouncy Castle documentation:  
