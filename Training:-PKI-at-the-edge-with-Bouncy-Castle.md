@@ -5,38 +5,24 @@ This training shows how to use the Bouncy Castle APIs for generating certificate
 To take full advantage of the training content, you will need a background in Java development. The course material will suit developers who are beginners up to intermediate in terms of their experience with PKI and cryptography.  
 
 After the training, you will be able to:  
-
 * Determine the right key strengths for the security level you need  
-
 * Have a basic understanding of standard certificate request protocols and the relative security of some asymmetric algorithms  
-
 * Determine what type of certification request is appropriate for your key pair  
-
 * Create certification requests using the Bouncy Castle APIs for Java and Kotlin  
-
 * Create certificates using the Bouncy Castle APIs and EJBCA  
-
 * Save and encrypt private keys using the Bouncy Castle APIs for Java and Kotlin  
-
 * Use KeyStores and understand their limitations in certified environments 
  
-
-The training is held by:  
-
+## The training is held by:  
 David Hook, Bouncy Castle Developer 
-
 Bastian Fredriksson, Solution Consultant 
-
  
 # For more information
 Training video: youtube link, when published 
 
 How-to guides in Bouncy Castle documentation:  
-
-How to Generate Key Pairs and Certification Requests: https://doc.primekey.com/x/UQ3NAg  
-
-How to Generate Certificates and CRLs: https://doc.primekey.com/x/Uw3NAg 
-
-How to Use the Bouncy Castle Kotlin API: https://doc.primekey.com/x/VQ3NAg 
+* How to Generate Key Pairs and Certification Requests: https://doc.primekey.com/x/UQ3NAg  
+* How to Generate Certificates and CRLs: https://doc.primekey.com/x/Uw3NAg 
+* How to Use the Bouncy Castle Kotlin API: https://doc.primekey.com/x/VQ3NAg 
 
 Video tutorial on how to set up a trial version of EJBCA on AWS: https://doc.primekey.com/ejbca/tutorials-and-guides/video-tutorial-setting-up-a-free-trial-version-of-ejbca-on-aws  
