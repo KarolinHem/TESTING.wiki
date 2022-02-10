@@ -14,10 +14,8 @@ To take full advantage of the training content, you will need a background in Ja
 * Use KeyStores and understand their limitations in certified environments 
  
 **The training is held by:**
-
-David Hook, Bouncy Castle Developer 
-
-Bastian Fredriksson, Solution Consultant 
+* David Hook, Bouncy Castle Developer 
+* Bastian Fredriksson, Solution Consultant 
  
 ## Watch the training
 [Training - PKI at the Edge with Bouncy Castle and EJBCA](https://www.youtube.com/watch?v=W9bR014L2SQ)
