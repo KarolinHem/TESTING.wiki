@@ -15,6 +15,7 @@ After the training, you will be able to:
  
 ## The training is held by:  
 David Hook, Bouncy Castle Developer 
+
 Bastian Fredriksson, Solution Consultant 
  
 # Watch the training
