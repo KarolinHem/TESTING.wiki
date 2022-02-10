@@ -18,7 +18,7 @@ To take full advantage of the training content, you will need a background in Ja
 * Bastian Fredriksson, Solution Consultant 
  
 ## Watch the training
-[Training - PKI at the Edge with Bouncy Castle and EJBCA](https://www.youtube.com/watch?v=W9bR014L2SQ)
+* [Training - PKI at the Edge with Bouncy Castle and EJBCA](https://www.youtube.com/watch?v=W9bR014L2SQ)
 
 ## For more information
 See our documentation:  
