@@ -14,6 +14,7 @@ To take full advantage of the training content, you will need a background in Ja
 * Use KeyStores and understand their limitations in certified environments 
  
 **The training is held by:**
+
 David Hook, Bouncy Castle Developer 
 
 Bastian Fredriksson, Solution Consultant 
