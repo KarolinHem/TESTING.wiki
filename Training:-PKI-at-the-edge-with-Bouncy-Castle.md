@@ -23,9 +23,6 @@ Bastian Fredriksson, Solution Consultant
 [Training - PKI at the Edge with Bouncy Castle and EJBCA](https://www.youtube.com/watch?v=W9bR014L2SQ)
 
 ## For more information
-How-to guides in Bouncy Castle documentation:  
-* [How to Generate Key Pairs and Certification Requests](https://doc.primekey.com/x/UQ3NAg)
-* [How to Generate Certificates and CRLs](https://doc.primekey.com/x/Uw3NAg)
-* [How to Use the Bouncy Castle Kotlin API](https://doc.primekey.com/x/VQ3NAg) 
-
-[Video Tutorial - Setting up a Free Trial Version of EJBCA on AWS](https://doc.primekey.com/x/GpNcAg)
+See our documentation:  
+* [How-to guides and exercises - PKI at the Edge](https://doc.primekey.com/x/Zw3NAg)
+* [Video Tutorial - Setting up a Free Trial Version of EJBCA on AWS](https://doc.primekey.com/x/GpNcAg)
